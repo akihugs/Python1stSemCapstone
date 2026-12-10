@@ -30,3 +30,6 @@ Charts and the insights file are created in this folder after choosing option 5.
 ## Concepts demonstrated
 
 The project uses functions, a menu loop, input checks, lists, dictionaries, list comprehensions, a recursive total function, classes, inheritance, method overriding, a custom exception, CSV files, and a lambda sort key in the analysis step.
+
+
+My first contribution to Python1stSemCapstone!
