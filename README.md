@@ -24,8 +24,10 @@ python main.py
 - Use Pandas to clean and group saved transaction data and NumPy for summary statistics.
 - Create charts for monthly spending by category, spending versus income, and transaction sizes.
 - Save written findings in `insights.txt`.
+- Includes basic input validation to help prevent incorrect transaction entries.
 
 Charts and the insights file are created in this folder after choosing option 5. The charts need enough matching transaction data to display each view.
+
 
 ## Concepts demonstrated
 
