@@ -33,3 +33,6 @@ The project uses functions, a menu loop, input checks, lists, dictionaries, list
 
 
 My first contribution to Python1stSemCapstone!
+
+
+My Contribution
